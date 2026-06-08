@@ -398,8 +398,6 @@ showMessagePage();
 
 function showMessagePage(){  
 
- 
-
 document.body.innerHTML = `
 
  
@@ -498,13 +496,9 @@ const openings = [
 const lines1 = [
 
 "Thank you for always being there for me.",
-
 "You make every day brighter.",
-
 "You are one of the most important people in my life.",
-
 "Our friendship means the world to me.",
-
 "I am grateful for every memory we share."
 
 ];
@@ -588,29 +582,11 @@ const message =
  
 
 `${random(openings)}
-
- 
-
 ${random(lines1)}
-
- 
-
 ${random(lines2)}
-
- 
-
 ${random(lines3)}
-
- 
-
 ${random(endings)}
-
- 
-
 ${random(closing)}`;
-
- 
-
 document.getElementById("message").value =
 
 message;
